@@ -1,6 +1,6 @@
 cask "zones" do
-  version "0.4.0"
-  sha256 "00fe758e18ffc6f7153027c31926d35ebfe0df12dcc3424aa66c5744ccb6197c"
+  version "0.5.0"
+  sha256 "36b3fef550bba04ed0378d4a8c082123b985b50620002454e5b0225b2505163b"
 
   url "https://zones.pinyridgelabs.com/Zones-#{version}.dmg"
   name "Zones"
